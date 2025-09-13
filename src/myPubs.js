@@ -1,0 +1,151 @@
+export const myPubs = [
+	{
+		id: 1,
+		title: `Hybrid Modeling of Porous Metal Plasticity:Integrating Micromorphic Theories withData-Driven Methods.`, 
+		date: `August 2025`,   
+		journal: `Accepted awaiting publication`,
+		authors: [`Roy Burson`, `koffi Enakousta`, `Yuelian Li`],
+		url: `https://ww3.math.ucla.edu/wp-content/uploads/2025/02/PaperHybridModeling-1.pdf`, 
+		DOI: null, 
+	},
+
+	{
+		id: 2,
+		title: `On the Smoothness of the Navier-Stokes Equation in Three Dimensions.`, 
+		date: `August 2025`,   
+		journal: null,
+		authors: [`Roy Burson`],
+		url: `https://www.researchgate.net/publication/393122777_On_the_Smoothness_of_the_Navier-Stokes_Equation_in_Three_Dimensions`, 
+		DOI: `10.13140/RG.2.2.29389.55528`, 
+	},
+	{
+		id: 3,
+		title: `The Sliding Tile Puzzle, Roots to Polynomials, and P vs. NP Complexity.`, 
+		date: `January 2025`,   
+		journal: null,
+		authors: [`Roy Burson`],
+		url: `https://www.researchgate.net/publication/387789812_THE_SLIDING_TILE_PUZZLE_ROOTS_TO_POLYNOMIALS_AND_P_VS_NP_COMPLEXITY`, 
+		DOI: `10.13140/RG.2.2.12163.62249`, 
+	},
+	{
+		id: 4,
+		title: `Base 64 Finite Compression Algorithm.`, 
+		date: `October 2024`,   
+		journal: null,
+		authors: [`Roy Burson`],
+		url: `https://www.researchgate.net/publication/384763205_BASE_64_FINITE_COMPRESSION_ALGORITHM`, 
+		DOI: `10.13140/RG.2.2.18929.90729`, 
+	},
+	
+	{
+		id: 5,
+		title: `Acceptable Numerical Simulations on Bellmans Forest Problem.`,
+		date: `January 2024`,   
+		journal: null,
+		authors: [`Roy Burson`],
+		url: `https://www.researchgate.net/publication/377466487_ACCEPTABLE_NUMERICAL_SIMULATION_ON_BELLMAN'S_FOREST_PROBLEM`, 
+		DOI: `10.13140/RG.2.2.16824.72961`, 
+	},
+	{
+		id: 6,
+		title: `A Complete Characterization of Congruent Numbers.`,
+		date: `December 2023`,   
+		journal: null,
+		authors: [`Roy Burson`],
+		url: `https://www.researchgate.net/publication/376796293_A_COMPLETE_CHARACTERIZATION_OF_CONGRUENT_NUMBERS`, 
+		DOI: `10.13140/RG.2.2.29607.93604`, 
+	},
+	{
+		id: 7,
+		title: `The Navier-Stokes Equation and Helmholtz Decomposition.`,
+		date: `February 2023`,   
+		journal: null,
+		authors: [`Roy Burson`],
+		url: `https://arxiv.org/abs/2302.14852`, 
+		DOI: `10.48550/arXiv.2302.14852`, 
+	},
+	{
+		id: 8,
+		title: `Ductile void growing in micromorphic GLPD porous plastic solids containing two populations of cavities with different sizes.`,
+		date: `April 2023`,   
+		journal: 'Mathematics and Mechanics of Complex Systems, Volume 10, Number 4',
+		authors: [`Roy Burson`, 'koffi Enakousta'],
+		url: `https://msp.org/memocs/2022/10-4/memocs-v10-n4-p04-s.pdf`, 
+		DOI: `10.2140/memocs.2022.10.395`, 
+	},
+	{
+		id: 9,
+		title: `Closed-form Analytic Solutions of the Problem of a Hollow Sphere Made of Second Gradient Plastic Porous Material and Subjected to Hydrostatic Loading.`,
+		date: `May 2022`,   
+		journal: 'Springer Nature Switzerland AG',
+		authors: [`Roy Burson`, `koffi Enakousta`],
+		url: `https://link.springer.com/chapter/10.1007/978-3-031-04548-6_3`, 
+		DOI: `10.1007/978-3-031-04548-6_3`, 
+	},
+	{
+		id: 10,
+		title: `On the Trajectories of the 3x+1 Problem.`,
+		date: `May 2020`,   
+		journal: null,
+		authors: [`Roy burson`],
+		url: `https://www.researchgate.net/publication/341451219_ON_THE_TRAJECTORIES_OF_THE_3x_1_PROBLEM`, 
+		DOI: null, 
+	},
+	{
+		id: 11,
+		title: `Integer Representations and Trajectories of the 3x+1 Problem.`,
+		date: `June 2019`,   
+		journal: null,
+		authors: [`Roy burson`],
+		url: `https://arxiv.org/abs/1906.10566`, 
+		DOI: `10.48550/arXiv.1906.10566`, 
+	},
+];
+
+export const workHistory = [
+	{
+		id: 5,
+		title: 'Software Developer/Artist',
+		company: 'N/A',
+		type: `Self Employed` ,  
+		start: '2022',
+		end: '2024',
+		duties: 'Developed a custom Node.js + JavaScript + HTML website to showcase physical art and the NFT collections while actively handling community engagement.'
+	},
+	{
+		id: 4,
+		title: 'Research Analyst',
+		company: 'IMASTECH LLC',
+		type: `Contract` ,  
+		start: '2021',
+		end: '2021',
+		duties: ' Enhanced mathematical aspects of the K&C concrete model for structural analysis.'
+	},
+	{
+		id: 3,
+		title: ' Stress Analyst',
+		company: 'Karagozian & Case, Inc.',
+		type: `Internship` ,  
+		start: '2019',
+		end: '2019',
+		duties: ' Created software to compute and illustrate analytic results for continuum mechanics modeling,focusing on crystal dislocation density effects.'
+	},
+	{
+		id: 2,
+		title: 'Working Class Heating & Air',
+		company: ' Freudian Sip',
+		type: `Summer months` ,  
+		start: '2015',
+		end: '2018',
+		duties: 'Prepared and served beverages and food items, meeting customer needs promptly.'
+	},
+	{
+		id: 1,
+		title: 'Barista/Cashier',
+		company: ' Freudian Sip',
+		type: `Part time` ,  
+		start: '2015',
+		end: '2015',
+		duties: ' Installed and maintained residential and commercial HVAC systems, ensuring reliability and energy efficiency.'
+	}
+];
